@@ -1,5 +1,4 @@
-# # Enfoques de Investigación
-
+## ## Enfoques de Investigación
 
 
 ## ## Método Cualitativo

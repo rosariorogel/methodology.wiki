@@ -37,12 +37,12 @@ La varianza se calcula de la siguiente forma: por cada unidad de organización o
 
 Es una herramienta visual distintiva que ayuda a los investigadores a localizar y explorar los artículos pertinentes relacionados con su área de especialización. Es una plataforma gráfica que emplea métricas comparables para vincular estos elementos entre ellos.
 
-1. Visualización de redes de citas: Crea gráficos interactivos que muestran cómo un artículo está conectado con otros trabajos relevantes.
-2. Exploración de la literatura: Ayuda a encontrar artículos relacionados no solo directos, sino también por similitud temática y metodológica.
-3. Mapas de conexión: Muestra artículos que están conectados a un documento base a través de una red, ayudando a entender el contexto de la investigación.
-4. Interfaz intuitiva: Ofrece una experiencia de usuario simplificada y visualmente atractiva para explorar conexiones entre papers.
-5. Recomendaciones de artículos: Proporciona sugerencias de lecturas adicionales basadas en la conexión y relevancia con el artículo seleccionado.
-6. Búsqueda y filtrado: Permite buscar artículos específicos y filtrar los resultados según diversos criterios como año de publicación, autor, etc.
+> **1. Visualización de redes de citas: Crea gráficos interactivos que muestran cómo un artículo está conectado con otros trabajos relevantes.
+> **2. Exploración de la literatura: Ayuda a encontrar artículos relacionados no solo directos, sino también por similitud temática y metodológica.
+> **3. Mapas de conexión: Muestra artículos que están conectados a un documento base a través de una red, ayudando a entender el contexto de la investigación.
+> **4. Interfaz intuitiva: Ofrece una experiencia de usuario simplificada y visualmente atractiva para explorar conexiones entre papers.
+> **5. Recomendaciones de artículos: Proporciona sugerencias de lecturas adicionales basadas en la conexión y relevancia con el artículo seleccionado.
+> **6. Búsqueda y filtrado: Permite buscar artículos específicos y filtrar los resultados según diversos criterios como año de publicación, autor, etc.
 
 ***
 ## ¿Cómo sé cuál necesito?

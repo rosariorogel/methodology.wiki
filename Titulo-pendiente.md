@@ -1,5 +1,4 @@
 # #      Pendiente
-asdfghjk
 
 ## ##      VOSviewer
 

@@ -18,24 +18,31 @@ Las principales características de VOSviewer incluyen:
 
 > **5. Análisis de co-ocurrencias:** Identifica y visualiza la frecuencia de términos en los títulos y resúmenes de artículos.
 
+**Da click aquí para descargar esta herramienta:** https://www.vosviewer.com/download
 ***
 ## Bibliometrix
 
-Bibliometrix es una aplicación web de gestión de datos bibliométricos que permite explotar el grado de productividad, impacto, visibilidad y nivel de colaboración de la producción científica de la UOC y facilitar a sus profesores e investigadores (PDI) una herramienta donde puedan conocer y comparar sus publicaciones. Puede accederse a la aplicación desde el portal del Campus Virtual de la UOC.
+Es un paquete de software diseñado para realizar análisis bibliométricos y visualización de datos, en donde permite explorar el grado de productividad, impacto, visibilidad y nivel de colaboración de la producción científica de la UOC. Además es una herramienta que facilita que los profesores e investigadores (PDI) puedan conocer y comparar sus publicaciones; y se enfoca principalmente en el análisis cuantitativo de la lectura científica.
 
-Muestra una comparativa del número de publicaciones por cada indicador entre las diferentes unidades de organización o áreas de conocimiento.
-Permite comparar estudios de la UOC, centros de investigación, grupos de investigación, autores, disciplinas académicas o campos de estudio.
-En cada caso, se cuentan las publicaciones firmadas por al menos un autor adscrito, en el año de publicación del artículo, en una de las unidades de organización o áreas de conocimiento.
+Las principales características de Bibliometrix incluyen:
 
-Muestra una comparativa de las citas recibidas.
-Permite comparar estudios de la UOC, centros de investigación, grupos de investigación, autores, disciplinas académicas o campos de estudio.
-En cada caso, se cuentan las publicaciones firmadas por al menos un autor adscrito, en el año de publicación del artículo, en una de las unidades de organización o áreas de conocimiento; el número de citas recibidas en cada una de las bases de datos; el total de publicaciones citadas, no citadas y el porcentaje.
-La varianza se calcula de la siguiente forma: por cada unidad de organización o área de conocimiento se calcula la media de citas recibidas por publicación. Del número exacto de citas de cada publicación, se resta la media y se hace la raíz cuadrada. Finalmente, se calcula la media de todas las raíces cuadradas.
+> **1. Importación de datos:** Permite importarlos desde diferentes bases de datos científicas en formatos compatibles (como BibTex, CSV y otros).
 
+> **2. Análisis de productividad científica:** Evalúa la productividad de autores, instituciones, países, y revistas, incluyendo métricas como el número de publicaciones y citas.
+
+> **3. Mapas de co-citación y co-autoría:** Genera estas redes que ayudan a visualizar las relaciones entre autores y trabajos citados en la literatura científica.
+
+> **4. Análisis de palabras clave:** Realiza análisis de términos y palabras clave, identificando tendencias y temas emergentes en un campo de investigación.
+
+> **5. Visualización:** Ofrece múltiples formas de visualizar los datos bibliométricos, incluyendo mapas de calor, gráficos de red y diagramas de árbol, facilitando la interpretación de los resultados.
+
+**Da click aquí para descargar esta herramienta:** https://www.bibliometrix.org/home/index.php/download
 ***
 ## Connected Papers
 
-Es una herramienta visual distintiva que ayuda a los investigadores a localizar y explorar los artículos pertinentes relacionados con su área de especialización. Es una plataforma gráfica que emplea métricas comparables para vincular estos elementos entre ellos.
+Es una herramienta visual distintiva que ayuda a los investigadores a localizar y explorar los artículos pertinentes relacionados con su área de especialización, además es una plataforma gráfica que emplea métricas comparables para vincular estos elementos entre ellos.
+
+Las principales características de Connected Papers incluyen:
 
 > **1. Visualización de redes de citas: Crea gráficos interactivos que muestran cómo un artículo está conectado con otros trabajos relevantes.
 > **2. Exploración de la literatura: Ayuda a encontrar artículos relacionados no solo directos, sino también por similitud temática y metodológica.
@@ -44,6 +51,7 @@ Es una herramienta visual distintiva que ayuda a los investigadores a localizar 
 > **5. Recomendaciones de artículos: Proporciona sugerencias de lecturas adicionales basadas en la conexión y relevancia con el artículo seleccionado.
 > **6. Búsqueda y filtrado: Permite buscar artículos específicos y filtrar los resultados según diversos criterios como año de publicación, autor, etc.
 
+**Da click aquí para usar esta herramienta:** https://www.connectedpapers.com/
 ***
 ## ¿Cómo sé cuál necesito?
 

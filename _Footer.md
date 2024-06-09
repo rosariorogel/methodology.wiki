@@ -6,4 +6,4 @@
 
 ## Connected Papers
 
-## ¿Cómo sé cuál necesito?
+## ## ¿Cómo sé cuál necesito?

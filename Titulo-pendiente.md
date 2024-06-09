@@ -1,5 +1,3 @@
-# Pendiente
-
 En este apartado web, se presentan diversas herramientas y una comparación de ellas para que los investigadores y estudiantes puedan desarrollar y manejar sus habilidades para crear gráficos efectivos en sus trabajos de investigación. Este apartado se enfoca en el uso de herramientas visuales para apoyar la investigación, destacando la importancia de la visualización en la comprensión y la presentación de datos complejos, que permiten no sólo la creación de gráficos estáticos y dinámicos, sino también la interacción con los datos en tiempo real mediante el lenguaje R y el estado del arte. Estas herramientas se integran con métodos de análisis de datos, facilitando la identificación de patrones y tendencias que pueden ser cruciales para las investigaciones científicas y sociales.
 
 A continuación, te mostramos tres herramientas y te presentamos sus ventajas y desventajas en un vídeo muy interesante para que sepas cuál de ellas está diseñada para ti.

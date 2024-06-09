@@ -6,6 +6,17 @@ A continuación te mostraremos algunas páginas recomendadas, sus ventajas y des
 
 ## ##      Bibliometrix
 
+Bibliometrics es una aplicación web de gestión de datos bibliométricos que permite explotar el grado de productividad, impacto, visibilidad y nivel de colaboración de la producción científica de la UOC y facilitar a sus profesores e investigadores (PDI) una herramienta donde puedan conocer y comparar sus publicaciones. Puede accederse a la aplicación desde el portal del Campus Virtual de la UOC.
+
+Muestra una comparativa del número de publicaciones por cada indicador entre las diferentes unidades de organización o áreas de conocimiento.
+Permite comparar estudios de la UOC, centros de investigación, grupos de investigación, autores, disciplinas académicas o campos de estudio.
+En cada caso, se cuentan las publicaciones firmadas por al menos un autor adscrito, en el año de publicación del artículo, en una de las unidades de organización o áreas de conocimiento.
+
+Muestra una comparativa de las citas recibidas.
+Permite comparar estudios de la UOC, centros de investigación, grupos de investigación, autores, disciplinas académicas o campos de estudio.
+En cada caso, se cuentan las publicaciones firmadas por al menos un autor adscrito, en el año de publicación del artículo, en una de las unidades de organización o áreas de conocimiento; el número de citas recibidas en cada una de las bases de datos; el total de publicaciones citadas, no citadas y el porcentaje.
+La varianza se calcula de la siguiente forma: por cada unidad de organización o área de conocimiento se calcula la media de citas recibidas por publicación. Del número exacto de citas de cada publicación, se resta la media y se hace la raíz cuadrada. Finalmente, se calcula la media de todas las raíces cuadradas.
+
 ## ##      Connected Papers
 
 Es una herramienta visual distintiva que ayuda a los investigadores a localizar y explorar los artículos pertinentes relacionados con su área de especialización. Es una plataforma gráfica que emplea métricas comparables para vincular estos elementos entre ellos.

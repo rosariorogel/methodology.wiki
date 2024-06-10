@@ -25,17 +25,9 @@ El enfoque cualitativo de investigación utiliza la recolección y análisis de 
 ## Taguett
 Es una herramienta de software de código abierto diseñada para facilitar el análisis cualitativo de datos. Su uso optimiza los procesos de análisis de datos no estructurados en la investigación.
 #### Usos Comunes de Taguette:
-
-
 -Investigación Académica: Ideal para investigadores que realizan análisis cualitativo de entrevistas, encuestas abiertas, y otros textos. 
-
-
 -Periodismo: Utilizada para analizar y codificar entrevistas y reportajes. 
-
-
 -Análisis de Políticas: Ayuda a analizar documentos legales, discursos, y otros textos relacionados con políticas públicas. 
-
-
 #### Ventajas de Taguette: 
 
 
@@ -67,101 +59,45 @@ Es una herramienta de software de código abierto diseñada para facilitar el an
 
 
 ## QDA Miner lite  
-
-
 Es un software de análisis cualitativo de datos (CAQDAS) fácil de usar y ampliamente utilizado para analizar datos de diversas fuentes, como entrevistas, transcripciones, notas de campo, documentos, imágenes y audio. Es una herramienta valiosa para investigadores que buscan organizar, codificar, analizar y visualizar datos cualitativos de manera eficiente y sistemática. 
-
-
 #### Ventajas: 
-
-
 -Facilidad de uso: tiene una interfaz intuitiva y fácil de usar, lo que lo hace accesible para investigadores con diferentes niveles de experiencia en informática. 
-
-
 Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo texto, imágenes, audio y video. 
-
-
 -Funciones de codificación robustas: ofrece una amplia gama de herramientas para codificar datos cualitativos, incluyendo la creación de códigos, la aplicación de códigos a segmentos de texto, la búsqueda de códigos y la gestión de códigos. 
-
-
 -Análisis de datos flexible: permite realizar diversos tipos de análisis cualitativos, como análisis de contenido, análisis de redes sociales y análisis temático. 
-
-
 -Visualización de datos: permite crear visualizaciones atractivas e informativas de datos cualitativos, como diagramas de redes, nubes de palabras, gráficos de barras y mapas conceptuales. 
-
-
 #### Desventajas:  
-
-
 -Curva de aprendizaje: requiere un cierto nivel de familiarización con las técnicas de análisis cualitativo y el software en sí. 
-
-
 -Limitaciones en el análisis estadístico: no ofrece las mismas capacidades de análisis estadístico que otro software CAQDAS, como NVivo y Atlas.ti. 
-
-
 -Soporte técnico limitado: Al ser un software relativamente nuevo, QDA Miner no cuenta con un soporte técnico tan extenso como otro software CAQDAS más establecidos. 
-
-
 -Costo: dependiéndolas necesidades tiene un costo de licencia, lo que puede ser un obstáculo para algunos investigadores. 
-
-
 ##### Trabajos que utilizaron esta herramienta:
-
 Explorando las experiencias de los docentes con la integración de la tecnología en el aula: Un estudio de caso utilizando QDA Miner Lite" por Gómez, M. I., & Buriticá, M. A. (2019). Revista de Educación y Tecnología, 20(1), 1-17. 
 ## Enfoque mixto
-
-
 La “metodología mixta”, es un enfoque pragmático de investigación, busca  que  los  datos  cualitativos se acoplen  a  los datos  cuantitativos, con  el  fin de enriquecer   la   metodología   y   los   resultados   de investigación. Este enfoque es adecuado por que logra una perspectiva más amplia y profunda, logrando una mayor teorización, los  datos son  más  y  variados.  
 ### Herramientas
 ## LimeSurvey:
 LimeSurvey es una aplicación gratuita de encuestas en línea de código abierto escrita en [PHP](https://secure.php.net/manual/en/intro-whatis.php) y distribuida bajo [gpl-2.0.html Licencia pública general GNU 2](https://www.gnu.org/licenses/). El software permite a los usuarios crear y publicar encuestas en línea, recopilar respuestas, crear estadísticas y exportar los resultados a otras aplicaciones.
-
 Se trata de una herramienta extremadamente versátil, donde se puede crear todo tipo de encuestas, con la posibilidad de definir preguntas en varios idiomas y crear usuarios para limitar el acceso a las encuestas. Además permite exportar los resultados en múltiples formatos. Y por si fueses poco, incorpora la posibilidad de generar encuestas en papel con un formato que permite se procesado automáticamente tan solo escaneando los resultados a PDF. 
-
 Para realizar una encuesta, creará una cuenta con datos personales y básicos, te permite muchas opciones sobre el tipo de pregunta las diferentes respuestas, el diseño color tamaño de letra y darle la personalización que desees. En cuanto a la roja miento de resultados se pueden interpretar en gráficas en datos numéricos datos estadísticos etcétera si lo que deseas es solamente contestar una encuesta de la LimeSurvey no necesitas crear una cuenta con el puro enlace directo puede responderla. 
-
-
 #### Trabajos que utilizaron esta herramienta:
-
 Felipe, A. C. A. (s/f). AREA DEL PROYECTO: Ingeniería de Software y Programación Web. 
 [tesis.pdf (ucuenca.edu.ec)](https://dspace.ucuenca.edu.ec/bitstream/123456789/21676/1/tesis.pdf)
-
 ## MAXQDA:
 Ofrece herramientas para la organización y el análisis de datos (https://es.wikipedia.org/wiki/An%C3%A1lisis_de_datos) cualitativos. Esto comprende texto, audio, imagen, vídeo y archivos bibliográficos, así como datos de encuestas.
 ### Características de MAXQDA 2020:
-
 -Importación de documentos de texto, tablas, audio, vídeo, imágenes, tuits de Twitter, encuestas.
-
-
 -Almacenamiento de datos en archivo de proyectos.
-
-
 -Lectura, edición y codificación de datos.
-
-
 -Creación de vínculos entre partes de documentos.
-
-
-#### Anotación de datos a través de memos:
-
-
+## Anotación de datos a través de memos:
 -Versión idéntica para Windows y Mac con compatibilidad completa con el intercambio de archivos 
-
 -Estructura del programa clara e intuitiva 
-
 -Flexibilidad de Datos; importa en los tipos de archivo más comunes (Word, Excel, PDF, imágenes, video, etc.) y otros formatos especiales (tweets, conjuntos de datos de SPSS, documentos pre-estructurados y más). 
-
 -Funciones extensas y diferenciadas combinadas con una única y avanzada visualización disponible para los procesos de codificación, escritura de memos y búsqueda. 
-
 -Integración perfecta en el mundo de MS Office y paquetes de software estadísticos 
-
-
 #### Trabajos que utilizaron esta herramienta:
-
 Beltrán-Ruiz, L., Mandujano, S., Reyes, J., & Espinosa-Bautista, J. (2018). Uso del software MAXQDA en el análisis de datos cualitativos multimodales en Psicología Clínica. 
-
-
 ## Para tener una mejor experiencia utilizando estas herramientas, te sugerirnos mirar el siguiente video: 
 https://youtu.be/QojvHRwqCQE
-
 <img src="{{ site.baseurl }}/assets/img/Herramientas.png">

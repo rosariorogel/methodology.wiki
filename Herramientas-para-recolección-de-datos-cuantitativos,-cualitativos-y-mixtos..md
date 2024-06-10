@@ -105,3 +105,7 @@ Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo tex
 ##### Trabajos que utilizaron esta herramienta:
 
 Explorando las experiencias de los docentes con la integración de la tecnología en el aula: Un estudio de caso utilizando QDA Miner Lite" por Gómez, M. I., & Buriticá, M. A. (2019). Revista de Educación y Tecnología, 20(1), 1-17. 
+## Enfoque mixto
+### Herramientas
+
+## Para tener una mejor experiencia utilizando estas herramientas, te sugerirnos mirar el siguiente video: 

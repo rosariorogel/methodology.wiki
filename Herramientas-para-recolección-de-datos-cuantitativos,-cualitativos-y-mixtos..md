@@ -17,7 +17,8 @@ Uso como herramienta cuantitativa:
 Permite recopilar datos numéricos y estadísticos a través de encuestas y cuestionarios.
 Facilita la creación de encuestas con opciones de respuesta cerradas.
 Registra automáticamente las respuestas en una hoja de cálculo, lo que simplifica el análisis de datos.
-
+### Trabajos que utilizaron la herramienta:
+Leyva López, H. P., Pérez Vera, M. G., & Pérez Vera, S. M. (2018). [ Google Forms en la evaluación diagnóstica como apoyo en las actividades docentes. Caso con estudiantes de la Licenciatura en Turismo] (https://doi.org/10.23913/ride.v9i17.374 )
 ## Enfoque cualitativo 
 
 

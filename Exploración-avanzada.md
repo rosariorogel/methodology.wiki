@@ -26,7 +26,7 @@ Las principales características de VOSviewer incluyen:
 > **5. Análisis de co-ocurrencias:** Identifica y visualiza la frecuencia de términos en los títulos y resúmenes de artículos.
 
 ## Así se ve VOSviewer
-![](https://upload.wikimedia.org/wikipedia/commons/8/8f/Nodes_network_to_visualize_bibliometric_data_of_literature_on_Cikapundung_river.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Nodes_network_to_visualize_bibliometric_data_of_literature_on_Cikapundung_river.png/564px-Nodes_network_to_visualize_bibliometric_data_of_literature_on_Cikapundung_river.png)
 
 **Da click aquí para descargar esta herramienta:** https://www.vosviewer.com/download
 ***

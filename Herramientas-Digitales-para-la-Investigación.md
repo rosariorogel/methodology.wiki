@@ -9,13 +9,13 @@ Nuestro objetivo es brindar a los investigadores una guía completa y actualizad
 ## Herramientas
 
 ## Académica
-### Intro:
+### Introducción:
 
 ## Formales
-### Intro:
+### Introducción:
 
 ## Informales
-### Intro:
+### Introducción:
 
 # Recurso de ayuda
-![](assets/img/RecursoHDI-18.jpg)
+![Infografía](assets/img/RecursoHDI-18.jpg)

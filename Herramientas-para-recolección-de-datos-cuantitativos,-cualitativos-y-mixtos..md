@@ -1,6 +1,6 @@
 # Herramientas para recolección de datos cuantitativos, cualitativos y mixtos. 
 ## Enfoques de investigación
-
+Los enfoques de investigación son un conjunto de **planteamientos, sistematizados y controlados**, que se encargan de orientar la resolución de un problema. Cuando se realiza una investigación, se obtienen los conocimientos necesarios para resolver situaciones problemáticas y contrastar teorías, que pueden ser aplicadas en cualquier aspecto de la vida y permiten visualizar la participación social, económica, cultural, educativa, política, entre otros. Para ello, el investigador debe establecer qué pretende hacer en su estudio y su elección depende de los objetivos de su investigación, la naturaleza de los datos, los métodos y herramientas de recopilación que utilizará y otros aspectos que pueden definir su centro de atención en la investigación. Igualmente, para escoger un enfoque de investigación, se debe basar en cómo se define el tema y se plantea el problema. 
 ## Enfoque cuantitativo
 
 ### Herramientas

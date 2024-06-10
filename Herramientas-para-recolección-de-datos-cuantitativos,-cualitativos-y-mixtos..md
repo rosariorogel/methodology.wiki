@@ -129,7 +129,7 @@ Felipe, A. C. A. (s/f). AREA DEL PROYECTO: Ingeniería de Software y Programaci�
 [tesis.pdf (ucuenca.edu.ec)](https://dspace.ucuenca.edu.ec/bitstream/123456789/21676/1/tesis.pdf)
 
 #### MAXQDA:
-Ofrece herramientas para la organización y el [análisis de datos](https://es.wikipedia.org/wiki/An%C3%A1lisis_de_datos) cualitativos. Esto comprende texto, audio, imagen, vídeo y archivos bibliográficos, así como datos de encuestas.
+Ofrece herramientas para la organización y el análisis de datos (https://es.wikipedia.org/wiki/An%C3%A1lisis_de_datos) cualitativos. Esto comprende texto, audio, imagen, vídeo y archivos bibliográficos, así como datos de encuestas.
 ### Características de MAXQDA 2020:
 
 -Importación de documentos de texto, tablas, audio, vídeo, imágenes, tuits de Twitter, encuestas.

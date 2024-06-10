@@ -46,3 +46,28 @@ Taguette se utiliza para analizar datos no estructurados, como texto, audio, vid
 
 
 #### Admite la importación de varios tipos de archivos, incluyendo: 
+
+
+-PDFs 
+
+
+-Archivos de Word (.docx) 
+
+
+-Archivos de texto (.txt) 
+
+
+-HTML 
+
+
+-EPUB 
+
+
+-MOBI 
+
+
+-Archivos de documentos abiertos (.odt) 
+
+
+
+-Archivos de texto rico (.rtf) 

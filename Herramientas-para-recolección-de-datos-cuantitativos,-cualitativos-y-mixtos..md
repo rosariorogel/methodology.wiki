@@ -84,3 +84,17 @@ Es un software de análisis cualitativo de datos (CAQDAS) fácil de usar y ampli
 
 -Facilidad de uso: tiene una interfaz intuitiva y fácil de usar, lo que lo hace accesible para investigadores con diferentes niveles de experiencia en informática. 
 
+
+Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo texto, imágenes, audio y video. 
+
+
+-Funciones de codificación robustas: ofrece una amplia gama de herramientas para codificar datos cualitativos, incluyendo la creación de códigos, la aplicación de códigos a segmentos de texto, la búsqueda de códigos y la gestión de códigos. 
+
+
+-Análisis de datos flexible: permite realizar diversos tipos de análisis cualitativos, como análisis de contenido, análisis de redes sociales y análisis temático. 
+
+
+-Visualización de datos: permite crear visualizaciones atractivas e informativas de datos cualitativos, como diagramas de redes, nubes de palabras, gráficos de barras y mapas conceptuales. 
+
+
+-Integración con otras herramientas: se puede integrar con otras herramientas de investigación cualitativa, como SPSS y WordStat, para ampliar sus capacidades. 

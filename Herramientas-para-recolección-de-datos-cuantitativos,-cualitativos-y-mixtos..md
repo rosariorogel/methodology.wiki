@@ -98,3 +98,18 @@ Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo tex
 
 
 -Integración con otras herramientas: se puede integrar con otras herramientas de investigación cualitativa, como SPSS y WordStat, para ampliar sus capacidades. 
+
+
+##### Desventajas:  
+
+
+-Curva de aprendizaje: requiere un cierto nivel de familiarización con las técnicas de análisis cualitativo y el software en sí. 
+
+
+-Limitaciones en el análisis estadístico: no ofrece las mismas capacidades de análisis estadístico que otro software CAQDAS, como NVivo y Atlas.ti. 
+
+
+-Soporte técnico limitado: Al ser un software relativamente nuevo, QDA Miner no cuenta con un soporte técnico tan extenso como otro software CAQDAS más establecidos. 
+
+
+-Costo: dependiéndolas necesidades tiene un costo de licencia, lo que puede ser un obstáculo para algunos investigadores. 

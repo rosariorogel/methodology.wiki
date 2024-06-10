@@ -71,3 +71,16 @@ Taguette se utiliza para analizar datos no estructurados, como texto, audio, vid
 
 
 -Archivos de texto rico (.rtf) 
+
+
+#### QDA Miner lite  
+
+
+Es un software de análisis cualitativo de datos (CAQDAS) fácil de usar y ampliamente utilizado para analizar datos de diversas fuentes, como entrevistas, transcripciones, notas de campo, documentos, imágenes y audio. Es una herramienta valiosa para investigadores que buscan organizar, codificar, analizar y visualizar datos cualitativos de manera eficiente y sistemática. 
+
+
+##### Ventajas: 
+
+
+-Facilidad de uso: tiene una interfaz intuitiva y fácil de usar, lo que lo hace accesible para investigadores con diferentes niveles de experiencia en informática. 
+

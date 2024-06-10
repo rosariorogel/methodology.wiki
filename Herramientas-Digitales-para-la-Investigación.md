@@ -11,6 +11,9 @@ Nuestro objetivo es brindar a los investigadores una guía completa y actualizad
 ## Académica
 ### Introducción:
 
+En este apartado se muestran algunas de las tantas herramientas que existen  para la investigación, que se pueden utilizar en el ámbito académico, ya que ayudan en la mejora,eficiencia y precisión, para así tener una investigación más enriquecida, por ello es importante utilizar las bibliotecas digitales que ofrecen las diferentes instituciones, ya que nos permiten ingresar a otras herramientas digitales que nos pueden ayudar en nuestra investigación. 
+
+
 **DOAJ**
 
 Es un directorio que lista revistas de acceso libre, científicas y académicas, que cumplan con estándares de alta calidad al utilizar la revisión por pares o control de calidad editorial y que sean gratuitas para todos al momento de su publicación.
@@ -36,6 +39,8 @@ _URL:_ [Doaj](https://www.doaj.org/)
 
 ## Formales
 ### Introducción:
+Aquí se muestran los sitios formales que facilitan el proceso de investigación, para poder tener mayor eficacia y visibilidad en los resultados. y que con ello sean innovadores ya que con el paso del tiempo estos pueden cambiar y es importante actualizarnos, para poder tener mejores resultados.
+
 
 **Redalyc (Red de Revistas Científicas de América Latina y el Caribe, España y Portugal)**
 
@@ -79,8 +84,42 @@ Cualquier persona con una conexión a internet puede acceder a Google Scholar y 
 
 _URL:_ [GoogleScholar](https://scholar.google.com/)
 
+**Duckduckgo**
+
+Es una herramienta de búsqueda, que enfatiza la protección y la privacidad de los usuarios, ya que no rastrea y almacena información personal, esto permite que aquellas personas que busquen información en esta herramienta se sientan seguras.
+
+_Sirve para:_
+En los navegadores actúa como buscador, pero en su versión para dispositivos móviles es un navegador web, con un buscador incorporado que nos ofrece tener una mayor búsqueda en la red, en donde podemos encontrar una gran variedad de información, además no guarda ninguna información personal y bloquea rastreadores en los sitios web.
+
+_Experiencia:_
+Fue muy fácil ingresar, ya que no tienes que registrarte y tu búsqueda se hace de manera automática, esta puede ser en diferentes idiomas, con ello obtendrás más información, uno de ellos es el Inglés, ya que solo en el buscador escribes lo que desees y esto te permitirá tener mayor acceso a información.
+
+_Es gratuita:_
+Con acceso a Internet, puedes acceder a ella sin ningún problema.
+
+_URL:_ https://duckduckgo.com/
+
+**Swissocows**
+
+Este se enfoca en la privacidad y no almacena datos a los usuarios, proporciona información de manera instantánea, está disponible en varios idiomas. lo que permite tener fácil acceso a información, de diferentes partes del mundo de una manera fácil y anónima, para así proteger tus datos personales.
+
+_Sirve para:_
+Buscar información en el menor tiempo posible, de forma rápida y segura, ya que cuando hagas una consulta de información no quedará rastro alguno, esto permite proteger a los usuarios, para así ser una comunidad segura, respeta tu privacidad, puedes consultar cualquier tema de tu agrado en el idioma que desees.
+
+_Experiencia:_
+Fue muy fácil de ingresar, no tuve que registrarme en la versión gratuita, no deja historial, tu búsqueda se hace de forma automática, encuentras variedad de información.
+Tiene dos opciones de uso el primero es de manera gratuita y el segundo de paga, como usuario decides cómo quieres pagar, de forma anual o mensual.
+
+_URL:_ https://swisscows.com/es
+
+
+      
+
+
 ## Informales
 ### Introducción:
+En este apartado se muestran las herramientas informales, estas deben ser seleccionadas con mucho cuidado, considerando su vocabulario, descripción en la actividad de investigación.
+
 
 **Sci-Hub**
 

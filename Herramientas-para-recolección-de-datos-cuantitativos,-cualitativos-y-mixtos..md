@@ -13,6 +13,14 @@ Características: Fácil creación de formularios, recolección de datos offline
 
 Trabajos que utilizaron la herramienta:
 Tetamanti, J. M. D. (2021). [Proceso de incorporación del sistema KoboToolbox en el contexto del trabajo comunitario de salud en terreno] ([https://www.academia.edu/54700883/Proceso_de_incorporaci%C3%B3n_del_sistema_KoboToolbox_en_el_contexto_del_trabajo_comunitario_de_salud_en_terreno)
+
+## Google Forms
+ puede utilizarse tanto como herramienta cualitativa como cuantitativa, dependiendo de los objetivos y el tipo de datos que se deseen recopilar:
+Uso como herramienta cuantitativa:
+Permite recopilar datos numéricos y estadísticos a través de encuestas y cuestionarios.
+Facilita la creación de encuestas con opciones de respuesta cerradas.
+Registra automáticamente las respuestas en una hoja de cálculo, lo que simplifica el análisis de datos.
+
 ## Enfoque cualitativo 
 
 

@@ -165,3 +165,5 @@ Beltrán-Ruiz, L., Mandujano, S., Reyes, J., & Espinosa-Bautista, J. (2018). Uso
 
 ## Para tener una mejor experiencia utilizando estas herramientas, te sugerirnos mirar el siguiente video: 
 https://youtu.be/QojvHRwqCQE
+
+<img src="{{ site.baseurl }}/assets/img/Herramientas.png" 

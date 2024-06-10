@@ -111,6 +111,56 @@ Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo tex
 
 Explorando las experiencias de los docentes con la integración de la tecnología en el aula: Un estudio de caso utilizando QDA Miner Lite" por Gómez, M. I., & Buriticá, M. A. (2019). Revista de Educación y Tecnología, 20(1), 1-17. 
 ## Enfoque mixto
+
+
+La “metodología mixta”, es un enfoque pragmático de investigación, busca  que  los  datos  cualitativos se acoplen  a  los datos  cuantitativos, con  el  fin de enriquecer   la   metodología   y   los   resultados   de investigación. Este enfoque es adecuado por que logra una perspectiva más amplia y profunda, logrando una mayor teorización, los  datos son  más  y  variados.  
 ### Herramientas
+#### LimeSurvey:
+LimeSurvey es una aplicación gratuita de encuestas en línea de código abierto escrita en [PHP](https://secure.php.net/manual/en/intro-whatis.php) y distribuida bajo [gpl-2.0.html Licencia pública general GNU 2](https://www.gnu.org/licenses/). El software permite a los usuarios crear y publicar encuestas en línea, recopilar respuestas, crear estadísticas y exportar los resultados a otras aplicaciones.
+
+Se trata de una herramienta extremadamente versátil, donde se puede crear todo tipo de encuestas, con la posibilidad de definir preguntas en varios idiomas y crear usuarios para limitar el acceso a las encuestas. Además permite exportar los resultados en múltiples formatos. Y por si fueses poco, incorpora la posibilidad de generar encuestas en papel con un formato que permite se procesado automáticamente tan solo escaneando los resultados a PDF. 
+
+Para realizar una encuesta, creará una cuenta con datos personales y básicos, te permite muchas opciones sobre el tipo de pregunta las diferentes respuestas, el diseño color tamaño de letra y darle la personalización que desees. En cuanto a la roja miento de resultados se pueden interpretar en gráficas en datos numéricos datos estadísticos etcétera si lo que deseas es solamente contestar una encuesta de la LimeSurvey no necesitas crear una cuenta con el puro enlace directo puede responderla. 
+
+
+##### Trabajos que utilizaron esta herramienta:
+
+Felipe, A. C. A. (s/f). AREA DEL PROYECTO: Ingeniería de Software y Programación Web. 
+[tesis.pdf (ucuenca.edu.ec)](https://dspace.ucuenca.edu.ec/bitstream/123456789/21676/1/tesis.pdf)
+
+#### MAXQDA:
+Ofrece herramientas para la organización y el [análisis de datos](https://es.wikipedia.org/wiki/An%C3%A1lisis_de_datos) cualitativos. Esto comprende texto, audio, imagen, vídeo y archivos bibliográficos, así como datos de encuestas.
+### Características de MAXQDA 2020:
+
+-Importación de documentos de texto, tablas, audio, vídeo, imágenes, tuits de Twitter, encuestas.
+
+
+-Almacenamiento de datos en archivo de proyectos.
+
+
+-Lectura, edición y codificación de datos.
+
+
+-Creación de vínculos entre partes de documentos.
+
+
+#### Anotación de datos a través de memos:
+
+
+-Versión idéntica para Windows y Mac con compatibilidad completa con el intercambio de archivos 
+
+-Estructura del programa clara e intuitiva 
+
+-Flexibilidad de Datos; importa en los tipos de archivo más comunes (Word, Excel, PDF, imágenes, video, etc.) y otros formatos especiales (tweets, conjuntos de datos de SPSS, documentos pre-estructurados y más). 
+
+-Funciones extensas y diferenciadas combinadas con una única y avanzada visualización disponible para los procesos de codificación, escritura de memos y búsqueda. 
+
+-Integración perfecta en el mundo de MS Office y paquetes de software estadísticos 
+
+
+##### Trabajos que utilizaron esta herramienta:
+
+Beltrán-Ruiz, L., Mandujano, S., Reyes, J., & Espinosa-Bautista, J. (2018). Uso del software MAXQDA en el análisis de datos cualitativos multimodales en Psicología Clínica. 
+
 
 ## Para tener una mejor experiencia utilizando estas herramientas, te sugerirnos mirar el siguiente video: 

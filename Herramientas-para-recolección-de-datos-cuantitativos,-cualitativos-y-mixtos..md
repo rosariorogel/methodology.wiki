@@ -68,7 +68,7 @@ Es una herramienta de software de código abierto diseñada para facilitar el an
 -EPUB 
 
 
-#### QDA Miner lite  
+## QDA Miner lite  
 
 
 Es un software de análisis cualitativo de datos (CAQDAS) fácil de usar y ampliamente utilizado para analizar datos de diversas fuentes, como entrevistas, transcripciones, notas de campo, documentos, imágenes y audio. Es una herramienta valiosa para investigadores que buscan organizar, codificar, analizar y visualizar datos cualitativos de manera eficiente y sistemática. 

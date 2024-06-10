@@ -21,7 +21,7 @@ Acceso a contenido académico: DOAJ proporciona acceso a una amplia variedad de 
 Promoción del acceso abierto: DOAJ fomenta el acceso abierto a la información académica y científica, lo que ayuda a reducir las barreras de acceso y a aumentar la visibilidad y el impacto de la investigación.
 Indexación y clasificación: DOAJ indexa y clasifica revistas de acceso abierto, lo que facilita la búsqueda y la recuperación de información relevante.
 
-_Mi experiencia: _
+_Mi experiencia:_
 
 Ha sido una herramienta fundamental durante mi universidad. Me ha permitido acceder a una gran cantidad de artículos científicos de muy alta calidad y de manera gratuita, lo que ha sido realmente conveniente para realizar mis investigaciones y trabajos académicos. Almacena artículos de diferentes áreas de conocimiento que ha sido relevante para diferentes cursos y proyectos.
 
@@ -81,6 +81,28 @@ _URL:_ [GoogleScholar](https://scholar.google.com/)
 
 ## Informales
 ### Introducción:
+
+**Sci-Hub**
+
+Es un repositorio en línea y sitio web de biblioteca fantasma que brinda acceso gratuito a millones de artículos académicos, libros y otras publicaciones científicas. Su objetivo es democratizar el conocimiento haciendo que la investigación científica esté disponible para todos, independientemente de su afiliación institucional o capacidad de pago.
+
+_Nos puede servir para:_
+
+Estudiantes e investigadores: Acceder a artículos académicos y libros para sus estudios e investigaciones, incluso si no tienen acceso a bases de datos pagas.
+Profesores y educadores: Encontrar materiales de enseñanza y recursos para sus cursos.
+Profesionales y público en general: Mantenerse informados sobre los últimos avances en diversas áreas del conocimiento.
+
+_Mi experiencia:_
+
+En mis años de universidad, Sci-Hub fue un recurso indispensable para mi formación académica. Como estudiante de la licenciatura en Comunicación, acceder a artículos científicos de revistas especializadas era crucial para profundizar en mis conocimientos y realizar trabajos de investigación de calidad. Sin embargo, el alto costo de las suscripciones en otras páginas me impedía acceder a gran parte de la información que necesitaba.
+Sci-Hub me permitió superar esta barrera económica y acceder a una gran cantidad de material académico de forma gratuita.
+
+_Gratuita:_
+
+Cualquier persona con una conexión a internet puede acceder a Google Scholar y utilizar todas sus funciones de forma gratuita.
+
+_URL:_ [Sci-hub](https://www.sci-hub.st/)
+
 
 # Recurso de ayuda
 ![RecursoHDI](assets/img/RecursoHDI-18.jpg)

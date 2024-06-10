@@ -7,12 +7,12 @@ El enfoque cuantitativo de investigación utiliza la recolección de datos para 
 ### Herramientas
 #### KoboToolbox:
 
-
 Herramienta desarrollada por la Iniciativa Humanitaria de Harvard para la recolección de datos en contextos humanitarios y de investigación.
 
 Características: Fácil creación de formularios, recolección de datos offline y online, análisis de datos integrados, compatible con dispositivos móviles.
 
 Trabajos que utilizaron la herramienta:
+Tetamanti, J. M. D. (2021). [Proceso de incorporación del sistema KoboToolbox en el contexto del trabajo comunitario de salud en terreno] ([https://www.academia.edu/54700883/Proceso_de_incorporaci%C3%B3n_del_sistema_KoboToolbox_en_el_contexto_del_trabajo_comunitario_de_salud_en_terreno)
 ## Enfoque cualitativo 
 
 

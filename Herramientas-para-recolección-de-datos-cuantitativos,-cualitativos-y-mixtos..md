@@ -105,3 +105,8 @@ Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo tex
 
 
 -Costo: dependiéndolas necesidades tiene un costo de licencia, lo que puede ser un obstáculo para algunos investigadores. 
+
+
+##### TRABAJOS QUE UTILIZARON ESTA HERRAMIENTA:
+
+Explorando las experiencias de los docentes con la integración de la tecnología en el aula: Un estudio de caso utilizando QDA Miner Lite" por Gómez, M. I., & Buriticá, M. A. (2019). Revista de Educación y Tecnología, 20(1), 1-17. 

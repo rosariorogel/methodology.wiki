@@ -5,6 +5,10 @@ Los enfoques de investigación son un conjunto de **planteamientos, sistematizad
 ## Enfoque cuantitativo
 El enfoque cuantitativo de investigación utiliza la recolección de datos para probar hipótesis con base en la medición numérica y el análisis estadístico, con el fin de establecer pautas de comportamiento y probar teorías. La metodología de la investigación cuantitativa es un conjunto de técnicas viables que permiten estudiar las variables de interés de una determinada población o fenómeno; se basa en el uso de técnicas estadísticas para conocer y describir a la población que se está estudiando; se puede utilizar en diferentes áreas de conocimiento.
 ### Herramientas
+#### KoboToolbox:
+Herramienta desarrollada por la Iniciativa Humanitaria de Harvard para la recolección de datos en contextos humanitarios y de investigación. Características: Fácil creación de formularios, recolección de datos offline y online, análisis de datos integrados, compatible con dispositivos móviles.
+
+Trabajos que utilizaron la herramienta:
 ## Enfoque cualitativo 
 
 

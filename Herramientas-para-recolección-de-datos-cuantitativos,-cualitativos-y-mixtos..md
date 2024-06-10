@@ -30,3 +30,18 @@ Taguette se utiliza para analizar datos no estructurados, como texto, audio, vid
 
 
 -Análisis de Políticas: Ayuda a analizar documentos legales, discursos, y otros textos relacionados con políticas públicas. 
+
+
+#### Ventajas de Taguette: 
+
+
+-Gratuito y de Código Abierto: No hay costos asociados y el código está disponible para su revisión y modificación. 
+
+
+-Facilidad de Uso: No requiere conocimientos técnicos avanzados para comenzar. 
+
+
+-Flexibilidad y Colaboración: Soporta la colaboración y se adapta a diferentes tipos de proyectos cualitativos. 
+
+
+#### Admite la importación de varios tipos de archivos, incluyendo: 

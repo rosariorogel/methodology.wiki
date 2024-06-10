@@ -1,3 +1,6 @@
+# Exploración avanzada
+## Herramientas clave para analizar el Estado del Arte en la gestión de información
+
 En esta sección del sitio web, se presentan diversas herramientas gráficas con el objetivo de ayudar a los investigadores y estudiantes a visualizar los datos obtenidos de sus consultas. Además, ofrece una comparación entre ellas para permitir el desarrollo y manejo de sus competencias y habilidades. 
 
 El énfasis de esta sección radica en la utilización de herramientas ópticas, lo que subraya la importancia de la visualización de la información para comprender y presentar conjuntos de datos complejos. Estas herramientas no solo permiten la generación de gráficos estáticos y dinámicos, sino que también facilitan la interacción de datos en tiempo real mediante  lenguaje R y el estado del arte. 

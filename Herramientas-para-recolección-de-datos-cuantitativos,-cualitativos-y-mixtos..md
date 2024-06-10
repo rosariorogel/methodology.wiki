@@ -22,3 +22,11 @@ Taguette se utiliza para analizar datos no estructurados, como texto, audio, vid
 
 ##### Usos Comunes de Taguette:
 
+
+-Investigación Académica: Ideal para investigadores que realizan análisis cualitativo de entrevistas, encuestas abiertas, y otros textos. 
+
+
+-Periodismo: Utilizada para analizar y codificar entrevistas y reportajes. 
+
+
+-Análisis de Políticas: Ayuda a analizar documentos legales, discursos, y otros textos relacionados con políticas públicas. 

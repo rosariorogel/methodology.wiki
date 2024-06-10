@@ -1,2 +1,9 @@
 # Herramientas para recolección de datos cuantitativos, cualitativos y mixtos. 
-## INTRODUCCION
+## Enfoques de investigación
+
+## Enfoque cuantitativo
+
+### Herramientas
+## Enfoque cualitativo 
+
+### Herramientas

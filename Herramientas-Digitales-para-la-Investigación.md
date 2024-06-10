@@ -18,3 +18,4 @@ Nuestro objetivo es brindar a los investigadores una guía completa y actualizad
 ### Intro:
 
 # Recurso de ayuda
+![](assets/img/RecursoHDI-18.jpg)

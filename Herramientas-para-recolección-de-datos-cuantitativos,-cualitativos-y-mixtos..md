@@ -26,7 +26,7 @@ El enfoque cualitativo de investigación utiliza la recolección y análisis de 
 ### Herramientas
 ## Taguett
 Es una herramienta de software de código abierto diseñada para facilitar el análisis cualitativo de datos. Su uso optimiza los procesos de análisis de datos no estructurados en la investigación.
-### Usos Comunes de Taguette:
+#### Usos Comunes de Taguette:
 
 
 -Investigación Académica: Ideal para investigadores que realizan análisis cualitativo de entrevistas, encuestas abiertas, y otros textos. 
@@ -74,7 +74,7 @@ Es una herramienta de software de código abierto diseñada para facilitar el an
 Es un software de análisis cualitativo de datos (CAQDAS) fácil de usar y ampliamente utilizado para analizar datos de diversas fuentes, como entrevistas, transcripciones, notas de campo, documentos, imágenes y audio. Es una herramienta valiosa para investigadores que buscan organizar, codificar, analizar y visualizar datos cualitativos de manera eficiente y sistemática. 
 
 
-##### Ventajas: 
+#### Ventajas: 
 
 
 -Facilidad de uso: tiene una interfaz intuitiva y fácil de usar, lo que lo hace accesible para investigadores con diferentes niveles de experiencia en informática. 
@@ -92,7 +92,7 @@ Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo tex
 -Visualización de datos: permite crear visualizaciones atractivas e informativas de datos cualitativos, como diagramas de redes, nubes de palabras, gráficos de barras y mapas conceptuales. 
 
 
-##### Desventajas:  
+#### Desventajas:  
 
 
 -Curva de aprendizaje: requiere un cierto nivel de familiarización con las técnicas de análisis cualitativo y el software en sí. 
@@ -107,7 +107,7 @@ Versatilidad: puede manejar una amplia gama de formatos de datos, incluyendo tex
 -Costo: dependiéndolas necesidades tiene un costo de licencia, lo que puede ser un obstáculo para algunos investigadores. 
 
 
-#### Trabajos que utilizaron esta herramienta:
+##### Trabajos que utilizaron esta herramienta:
 
 Explorando las experiencias de los docentes con la integración de la tecnología en el aula: Un estudio de caso utilizando QDA Miner Lite" por Gómez, M. I., & Buriticá, M. A. (2019). Revista de Educación y Tecnología, 20(1), 1-17. 
 ## Enfoque mixto

@@ -77,8 +77,8 @@ LimeSurvey es una aplicación gratuita de encuestas en línea de código abierto
 Se trata de una herramienta extremadamente versátil, donde se puede crear todo tipo de encuestas, con la posibilidad de definir preguntas en varios idiomas y crear usuarios para limitar el acceso a las encuestas. Además permite exportar los resultados en múltiples formatos. Y por si fueses poco, incorpora la posibilidad de generar encuestas en papel con un formato que permite se procesado automáticamente tan solo escaneando los resultados a PDF. 
 Para realizar una encuesta, creará una cuenta con datos personales y básicos, te permite muchas opciones sobre el tipo de pregunta las diferentes respuestas, el diseño color tamaño de letra y darle la personalización que desees. En cuanto a la roja miento de resultados se pueden interpretar en gráficas en datos numéricos datos estadísticos etcétera si lo que deseas es solamente contestar una encuesta de la LimeSurvey no necesitas crear una cuenta con el puro enlace directo puede responderla. 
 #### Trabajos que utilizaron esta herramienta:
-Felipe, A. C. A. (s/f). AREA DEL PROYECTO: Ingeniería de Software y Programación Web. 
-[tesis.pdf (ucuenca.edu.ec)](https://dspace.ucuenca.edu.ec/bitstream/123456789/21676/1/tesis.pdf)
+Felipe, A. C. A. (s/f). [AREA DEL PROYECTO: Ingeniería de Software y Programación Web]
+(https://dspace.ucuenca.edu.ec/bitstream/123456789/21676/1/tesis.pdf)
 ## MAXQDA:
 Ofrece herramientas para la organización y el análisis de datos (https://es.wikipedia.org/wiki/An%C3%A1lisis_de_datos) cualitativos. Esto comprende texto, audio, imagen, vídeo y archivos bibliográficos, así como datos de encuestas.
 ### Características de MAXQDA 2020:

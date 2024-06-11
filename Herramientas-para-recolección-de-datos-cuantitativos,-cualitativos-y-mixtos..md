@@ -12,11 +12,7 @@ Trabajos que utilizaron la herramienta:
 Tetamanti, J. M. D. (2021). [Proceso de incorporación del sistema KoboToolbox en el contexto del trabajo comunitario de salud en terreno] ([https://www.academia.edu/54700883/Proceso_de_incorporaci%C3%B3n_del_sistema_KoboToolbox_en_el_contexto_del_trabajo_comunitario_de_salud_en_terreno)
 
 ## Google Forms
-Puede utilizarse tanto como herramienta cualitativa como cuantitativa, dependiendo de los objetivos y el tipo de datos que se deseen recopilar:
-Uso como herramienta cuantitativa:
-Permite recopilar datos numéricos y estadísticos a través de encuestas y cuestionarios.
-Facilita la creación de encuestas con opciones de respuesta cerradas.
-Registra automáticamente las respuestas en una hoja de cálculo, lo que simplifica el análisis de datos.
+Puede utilizarse tanto como herramienta cuantitativa, dependiendo de los objetivos y el tipo de datos que se deseen recopilar. Es una herramienta con una interfaz amigable y es de código abierto, permite recopilar datos numéricos y estadísticos a través de encuestas y cuestionarios, facilita la creación de encuestas con opciones de respuesta cerradas además registra automáticamente las respuestas en una hoja de cálculo, lo que simplifica el análisis de datos.
 ### Trabajos que utilizaron la herramienta:
 Leyva López, H. P., Pérez Vera, M. G., & Pérez Vera, S. M. (2018). [ Google Forms en la evaluación diagnóstica como apoyo en las actividades docentes. Caso con estudiantes de la Licenciatura en Turismo] (https://doi.org/10.23913/ride.v9i17.374 )
 ## Enfoque cualitativo 
